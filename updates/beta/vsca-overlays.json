@@ -1,8 +1,8 @@
 {
   "part": "vsca-overlays",
-  "version": "0.1.1.0",
-  "notes": "Rolling incidents + VSCA drive-through steps",
+  "version": "0.1.2.0",
+  "notes": "Settings preview, team or driver names, foldable sections",
   "minLoader": 1,
   "minLauncher": 1,
-  "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.1.1.0/VscaOverlays.Module-0.1.1.0.dll", "sha256": "3a29218fe04b2b04eaeeba62840cd0b013e53845cdb9ff40da1449a2dbdc2cdf", "size": 666624, "signature": "ZkrRjK8bgo6FPZ6HR8LDA1Ee624qzmShg4sM27hznJE51deNclo3nihh08zH19pWA8LGhQ1HBJJB/qqiUKW3HlCt4cEyeESdvuHdAoMPcMXF4VismVrnUFF9xHEEQaGP6Kjm1cVt0Wgaybn3m/k+NukkLB+7Bcty/Yka6OEUQEQwn2vJZa5XATs4/NoCsvLAnurHVl9Ny9tM+pq3kXls0yAMjJqb2f3U8qK0+PSupGVhjzMqhaVUYxRC73Q3WTIXEmRQv4XBimGsBL74ee6nC7fHJM10Mxa6IX4r6IStacRiDwe5RJ15/lWCJ1AuB/hy5Ckr/RwZ7djA0cc8EmpcA7eOUmIChFE5qehDbLIrRHVcRpQ+8K3vgNoBRwDePE2Z5fIYaMsNtOuPas3c+5UWh+YUtR01C/cYpbxA2oDNEYF/jUdIuvd7Dwu01XleNa+Wlf9dNgdBUesNcbYHwwE0Mn1yitWL85GilY5b1ZYKFcG27H4RHVHNciwxxGM1DTOI" }
+  "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.1.2.0/VscaOverlays.Module-0.1.2.0.dll", "sha256": "99f5085f34d0a126556d847ab09a321d18532fdb9ef8f634e8d0a67ce996193f", "size": 681472, "signature": "Rw5HiEz2UugSXIwG9sOLgsCobdDz/IyqUD3B17BBcRPlNjLjjcg9Ld8l0cLAjnIJYLQdbjToPxXAHF32HtAcCvOYbnDxrEnv0IZ2uRhGPNFI2Y4nbzxgj/Y0IqYGYlFgm7ndxwpjYXs9Fyb8PdGRlDdQQo9TiGAICQPbM2XVo/vqXFEkA3EvPE42WFwzSbtoR5FzOH6GnBiDp6hdPmYx40dKHWHjtyFc09uFH9X3d5OlH6rBdLa9bIEYVqslbk8YOCn+zWCV82WBKaguBaqyaBAcdo2Ymes+RfdMEYjRKHH8zxjS9taegB/0GRJleuXJxR0KckmZkWdCnV6RomuU5FQO8jGRheSUf0gvrynopSyh6x5uEtCvcQi3V+GDKOTHaYDgrOs0Tgtmqsxhd61K/i19s9RrV2g+4t9sRv1cAqU8tzk9d+D5EuTr6cS/5cgt0xXOY+dajSopubAQNCZymX9iu7U/wCDpd5M53i/buQOA88tdNlT8rr3VVCkb2IAS" }
 }

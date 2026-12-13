@@ -1,0 +1,8 @@
+{
+  "part": "vsca-overlays",
+  "version": "0.1.0.0",
+  "notes": "first version",
+  "minLoader": 1,
+  "minLauncher": 1,
+  "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.1.0.0/VscaOverlays.Module-0.1.0.0.dll", "sha256": "71536a9b11e5bc61856d3ded8a4911008d251b2f0fe8b8e897e04b9a676d1d67", "size": 664064, "signature": "knFTh4p4DNnGe0kfiKjt4V9l6cCXD1ji6xa1iJHCUw3Qp9m7Ni7Fszl3ruwoawhvUIlz21O214JGmfUsM8hW9yQJBbeAsJRmwsjEvlKfNfv6cBBC4WCbbabEaW4tDy3FINYPAUDdpLAZGX///AJvsPGJt8WzvY8/ZLi8/5+GG1V4iKTR/q/mjTzdtje7yh7FnBDu71H5Dh6I5BEcqh1Jk+B+18Di5hcpHIq3MSH+2Oxv8IdqqpdH3FUSH1eVeTcjAygZ5TS8Vevute5iwQ75YQcAuYRbACv2fDpR6EGEi3d2XiTwWSuwz6rOBwaI0BaHRXekUVy8wK3G818CdxSQQVaK3uzbZPiTVdYqdZEcI6wjTbInkNbHrUfFW2jHA4ejhbBVND4MjG+bPVXHLvFRAbpr12+ANEQu7LXIoyELmSZnpdQ8nyHh1K/rkSyFLXyMD3xK0TmfHRTX6k+qFIlsOdkJ860GxbMzvRZXQQceArv9UPOBf8Ae5puejjT05JN4" }
+}

@@ -1,8 +1,8 @@
 {
   "part": "vsca-overlays",
-  "version": "0.1.2.0",
-  "notes": "Settings previews, team or driver names, foldable sections, relative cars ahead and behind, relative columns, cars for other classes",
+  "version": "0.1.3.0",
+  "notes": "Relative cars ahead and behind, relative columns, cars for other classes, a preview per overlay",
   "minLoader": 1,
   "minLauncher": 1,
-  "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.1.2.0/VscaOverlays.Module-0.1.2.0.dll", "sha256": "5685fd8b80ee686eb99592c75c4cf73d232673c262da22d50ef720a568ddf3da", "size": 858112, "signature": "oPo91kHNdrJuN36a9cZIgrDTWFRjnsNX2GJkS/GxcZQV0Ed+ZTEVd49vqZqLBwaa4REcAJulaynpK27yp9IVzdAj8grPv102Uaax9LddpB8OH2EygRb1l9TisLmSw15msKLo5drLb9Y/NAEwYAnAsdB2z8O8xEspwsUouZ5B3O9KAqwSEHh8CDaLztoITfIKEfE+9yC0diWW9Lsmxsmgjfme68pOmm72OiFRNVpmNRuX6GTVhQ4kGxJxqsyheT8nyK/6CiVYmuOfBnAePX5SEd0grXkyqNQCelLywhUSWDuToEwzknSI4G9x7JWb7WrtRIjQal+bfSONd4U62+Zb/UFHkXET12fBdgC5AX3gpbcDavzy8lWqrNix9iZg/Imo7bpJuBszZ8rP6h1glbIa4YnHWJpW8OLe9ItvcBscpFbCx58E93Gz45sQGCtj8TBG5LPtPKhojoc2fmwgQ61FfEtv+WzYGabLOCBIZnouvLLIXJJsN0mpVug4gu7RCWlW" }
+  "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.1.3.0/VscaOverlays.Module-0.1.3.0.dll", "sha256": "82336f69efb2db9bfb3a1ae7e810421ea55c9cad6cd4141645a7235c75718887", "size": 858112, "signature": "baPvMhYXuVu97betUNJ7rRGx7NyddcecuXlEnkXma4K1gzpqd1UFAGCrny7ChsWJYKqYJryrYDeCMti76KNBipu5P1VHNO7xY4JgR73DXf+oSyFko3BIytA9jl6AW4RLwhVDyU/ecemLF169dvYS3s34nJ2ffAdE2FprBFsgHRLUat2syWj9/8kWunmrHdIMPSWXn68xKMNdU3AviqkjOi7JkLR7a9I266nHqahbubRNNVk44mXIYCTgn/98+cVkUMGs0uHTx+cygQfSwNnSGvlpfs8kMwwh67IROeG1xNbM1dYgPuOlvFm0Y6I80nVk7bv7nWTtIdtExsjF1QpXSqWeW0byz5Xy3IY+3A4kyLBDNxzYaT089O1g9NCiLLHIt7f1Xgjn7s82ls+G7gdIDU9eKXoIwgYJUeroW8pEeuhzwpNZSWuXK/ml5hxv+jWdr/lsJDkrf0f2KoiMQvHgXe19UgW3jJeH46cf5OWjYg363qjppVwMPW/UyfAPN7RV" }
 }

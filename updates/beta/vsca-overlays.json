@@ -1,7 +1,7 @@
 {
   "part": "vsca-overlays",
   "version": "0.1.4.0",
-  "notes": "Renamed to Martel Overlays, settings page in tabs, gap column in the relative",
+  "notes": "0.1.5.0: new VSCA Flag overlay (flag pop-up: banner / compact / digital flag), FLAGS settings tab with preview + test button",
   "minLoader": 1,
   "minLauncher": 1,
   "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.1.4.0/VscaOverlays.Module-0.1.4.0.dll", "sha256": "7ee5dc9adc600ec01655bbe5bf6fbd08b022d18caf545bb74c63333ada874f8f", "size": 871424, "signature": "jw674HO4i8glbc10ZvaiDo4x+4wJ06yC1v6hDbiimQZszRBz7AUXRqlGCb3bH0NcHLCDROqeFEr6/7rfpa2K/CbjDHe6E9iF6NxWUeYq6WwkknMbLS54WwhW1PcxvHebebX7vcSDdFClLx5tEHpbibbzw2XoP/XO1lxxo1M4U2r5bJWmcwWWsfuzK/twqyjLYyWxGmim33cJ4VV5y4PdblkSwmq2plj5IXOaPj402v56YB6dOr1WOUh9eqLEsz+/c0eeJso72PnxbgTud6gZJ7//q+kj+ZH+EQrSf3FOkJpFpSDA5uAaUwMuMR7SrpNHgtI7uXr9tAk4O7WSXg1z5BhhTnkZA1ojmW+IFXEzWvlPjH8eAEBiuK9o81oaMoa4XqnHpogNr0Va6TCz47BbrdevTu1imgceEtE5pf1yBTU2ZqN3Y+7Aidt/dwl5xJVNsb1Tcz629YwgQrDPzfxnphT1pHumGyxKEr9nd9aL463pl3IinrnC31Wl9UzFri2B" }

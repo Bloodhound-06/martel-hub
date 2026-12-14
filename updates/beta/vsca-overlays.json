@@ -1,7 +1,7 @@
 {
   "part": "vsca-overlays",
   "version": "0.1.8.0",
-  "notes": "0.1.8.0: new VSCA Delta overlay (delta, predicted lap, sectors, all-time PB)",
+  "notes": "0.1.8.1: fix - overlays showed no data (properties were registered under the wrong name)",
   "minLoader": 1,
   "minLauncher": 1,
   "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.1.8.0/VscaOverlays.Module-0.1.8.0.dll", "sha256": "d6eafe6585de2d1a4d347f4b9dec333a723ac271bd9a8813bd39c6de9ae0bf96", "size": 1189376, "signature": "mr1GgLOqEDghk0JXqf585pJmkwkiflGDMCBjP57EPtiUN33V9xjAQCdUiywYMkuxS0IhdXffcERh73mlu7NAR9pfMSYhiz948WoS5nRNYbuAQHnWh7fr4exvICrUUj23VFRahUkrTgha5VD2OMb+JrIVAfYBZ19S687Oe+dzyxHguTa9geTr9vhkuJpRdRVfrJri+a6qDBVorZAZ+Udv6BYpc1ALWkskd0Pm4383snU78rOttKZG27y9ZOYy4zY+E/uTVSObK/YP2sm44QZnuxFMv01ozoIu+XBp0zIVaqO+N5tzk6WwBVaBvFLUf1wYVDyrsvV0ySfGITYdYwvhx/ooSga/DnG//1L61ZTu1zCz+VH1NbP9uBR8ObaJ9Ugcb+rnGTRZfUs53gh4V5odpzJpiH6YD6gDfKcN1tykIiDMtK0t3jXgvnivScb65hFAgFauetpNNIjOl2QAozwGnRCpymKhC7shXdimi2MNbxOd4oR9x2i5QKvb/amSqv4a" }

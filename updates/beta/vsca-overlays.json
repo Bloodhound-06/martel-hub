@@ -1,8 +1,8 @@
 {
   "part": "vsca-overlays",
-  "version": "0.1.4.0",
-  "notes": "0.1.6.0: new VSCA Weather overlay (track/air temp + change, surface, rain, wind) + WEATHER tab",
+  "version": "0.1.6.0",
+  "notes": "0.1.6.0: new VSCA Weather overlay (track/air temp + change, surface, rain, wind) + VSCA Flag pop-up + WEATHER and FLAGS tabs",
   "minLoader": 1,
   "minLauncher": 1,
-  "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.1.4.0/VscaOverlays.Module-0.1.4.0.dll", "sha256": "7ee5dc9adc600ec01655bbe5bf6fbd08b022d18caf545bb74c63333ada874f8f", "size": 871424, "signature": "jw674HO4i8glbc10ZvaiDo4x+4wJ06yC1v6hDbiimQZszRBz7AUXRqlGCb3bH0NcHLCDROqeFEr6/7rfpa2K/CbjDHe6E9iF6NxWUeYq6WwkknMbLS54WwhW1PcxvHebebX7vcSDdFClLx5tEHpbibbzw2XoP/XO1lxxo1M4U2r5bJWmcwWWsfuzK/twqyjLYyWxGmim33cJ4VV5y4PdblkSwmq2plj5IXOaPj402v56YB6dOr1WOUh9eqLEsz+/c0eeJso72PnxbgTud6gZJ7//q+kj+ZH+EQrSf3FOkJpFpSDA5uAaUwMuMR7SrpNHgtI7uXr9tAk4O7WSXg1z5BhhTnkZA1ojmW+IFXEzWvlPjH8eAEBiuK9o81oaMoa4XqnHpogNr0Va6TCz47BbrdevTu1imgceEtE5pf1yBTU2ZqN3Y+7Aidt/dwl5xJVNsb1Tcz629YwgQrDPzfxnphT1pHumGyxKEr9nd9aL463pl3IinrnC31Wl9UzFri2B" }
+  "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.1.6.0/VscaOverlays.Module-0.1.6.0.dll", "sha256": "053b0f9d480acf58660a3764af0cea90b154ac6445e2c9a5a1860188cfb72272", "size": 1072640, "signature": "AqXt4PyRiu6p1itn1x820yzBmAu2U3h3K702sf32QdyMiMsRDr+inmyEQNb8t83HXRWTidByEGJ2WybHC6rhcTMhiAF0msFiE8+PFgJYPcJGYF5BPSBOjD4hEcG8cahv/vw7kJuwTx3yxr5egUd7sQKTvVeRRlvKbyH5SSagkAI8HUZWmxsnlPIKPTDazML628unmm58hFYu/uQvE5+7ybwTyNC9fxZ+6Hj1yTJ6k3gv5Xa2e5y3RTKP4yjOpMXipMLh0wAGghBYqwuPbp7D7cfy53SpjL4IuhFR2FW32vWgqi2sg9e72ubHpyoRGzxMtRe/jt+gEkiU6EqOFh9wOVptiNxC48awwnHAgZYSyjEVvzx9F9zFcV7HrB+4WX8xwfU39tHFXoWYfQ4hP8kreWHQsr/ol2j0EiRg3rsVJvlUkiBHh5zk1iTC4rD4M1cVvxl+xztezmDC2p+vbQ++cS1ekqMvn+1fzEe2+SNNDdq9FDXxCmu8BctzIuaQ1GPK" }
 }

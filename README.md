@@ -13,7 +13,7 @@
 **Martel Hub** is one installer for Martel Motorsports' iRacing tools. Pick the parts you want – every part is separate,
 updates itself, and can be removed on its own.
 
-<p align="center"><img src="assets/hero.png" alt="All six Martel Overlays on screen during a race" width="100%"></p>
+<p align="center"><img src="assets/hero.png" alt="Director and Martel Overlays – one installer" width="100%"></p>
 
 | | Part | What you get |
 |---|---|---|

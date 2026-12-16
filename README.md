@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases"><img src="https://img.shields.io/badge/DOWNLOAD-TracksideSetup.exe-F5CF25?style=for-the-badge&labelColor=16181D" alt="Download TracksideSetup.exe"></a>
+  <a href="../../releases"><img src="https://img.shields.io/badge/DOWNLOAD-TracksideSetup.exe-E5322D?style=for-the-badge&labelColor=16181D" alt="Download TracksideSetup.exe"></a>
   <br>
   <a href="../../releases"><img src="https://img.shields.io/github/downloads/Bloodhound-06/trackside-hub/total?label=downloads&color=2a2d35&style=flat-square" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/iRacing-SimHub-2a2d35?style=flat-square" alt="iRacing + SimHub">
@@ -13,7 +13,7 @@
 **Trackside Hub** is one installer for Martel Motorsports' iRacing tools. Pick the parts you want – every part is separate,
 updates itself, and can be removed on its own.
 
-<p align="center"><img src="assets/hero.png" alt="Trackside Overlays on screen during a race" width="100%"></p>
+<p align="center"><img src="assets/hero.png" alt="Trackside Hub: Trackside Overlays during a race, Trackside Director's stream overlay and the installer" width="100%"></p>
 
 | | Part | What you get |
 |---|---|---|

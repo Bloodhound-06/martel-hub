@@ -1,8 +1,8 @@
 {
   "part": "vsca-overlays",
-  "version": "0.1.8.1",
-  "notes": "0.1.8.1: fix - overlays showed no data (properties were registered under the wrong name)",
+  "version": "0.1.9.0",
+  "notes": "0.1.9.0: new VSCA Inputs overlay - throttle/brake/clutch/steering traces, ABS marks, pedal bars, gear + speed (INPUTS tab)",
   "minLoader": 1,
   "minLauncher": 1,
-  "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.1.8.1/VscaOverlays.Module-0.1.8.1.dll", "sha256": "14f061266374735779a5b29261abbfac08894ba708173523bdb0daf7577d9084", "size": 1189376, "signature": "LhXKZyDMe/oZH5ZFBfxknyATonz26XDkXreVRvkfuCp8/a7PwOa1x/k6LK/7ECsgHiZ1p7vOJyjvLxov4wdXwx/TBZEOSpmyXs4eHBdrK/ChDDnWMd7zPSthj/nZnzDCXtAYOuGB53/xHp8RMyaK/KLm8p+Y/3stqKtnrN1sbrep4GRY8Rv0S+0E/Zvc934BzZCRFkzbw75L7anD8YiVheetcRQJPoF78gsKMzwmu5Vx4YL0PRgRn2tnfrtpmi4GYslmlCt1ZFVzNtIrJ/WdJ7+BKZ+Pj0Yv1R9yhWB5VWaabHZJpE3WE9k5n5Yk/SJpoLQ/haFDNhZK+HF96miyWM5Fh/YFkkAvy7dhFoV73WsukkniqAT2mZZYsO98eJebPEt2s+6NLvU81exDajP1YvD5ypu1Px/wz2oZrgE2kVJvPZ5aOqMdZGxgYwUkI6A5xatY5nYf9pAmLegSZo8n+pvTXuDw3A0gW7hTwe9WJNv7Tl83rUFnYFBGXwyXeP8a" }
+  "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.1.9.0/VscaOverlays.Module-0.1.9.0.dll", "sha256": "c3d2fd54e5acb95290b1b49fce139635c936f079570a3290eed38320a51fe48c", "size": 1252864, "signature": "BhcwtRbunzBxnqXI5Fi/hkPGxacYUoaurbIno52xAAJYJt+zploIlQhZnUfEuZNScLjvTAlot19miPrBElMSZ3Xjr8WLH0R8R5HZL9vqWv+8p64uoX5m3fefmMOSZfxgOIad2OAfLd2vut+b1zJr7ZV1HSrWHsAevxMHACiW9KQ0mJi+YrY2+NxHU7+pSjvG+rbWbU2MBGgF0T/1Y0yIWQ6jfXFVYmZz8uW7Y7bfwv0fyQQmv5IOakYykf/mc0DwbeXzneX+xvyiiDNuxg5KgaPDpy9ZQNBfKZH/lZQ2gqgNnoV0i+0ucZVn6Gow42HxERs9I36jDqECW7Iwjx5IKiH8w0VgUW9mLzV1MzwLZKrOYnpyKiidsdmEhrSSB9N9pdhc5YtLjZ/KOK4Rbvc1BKJdrfywkZmhNy/h4ah/PbBMQRlIdFP72Zpw0nRT4FxPr+PpEbn1q6Op4NszakpJYlSkqV3S2/DLLNnOnNoE3hPvnZg5XaEbvkjHUkhzjxEl" }
 }

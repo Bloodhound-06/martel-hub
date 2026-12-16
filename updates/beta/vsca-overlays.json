@@ -1,8 +1,8 @@
 {
   "part": "vsca-overlays",
-  "version": "0.2.1.0",
-  "notes": "0.2.1.0: pit window + rejoin in VSCA Fuel; also VSCA Fuel, Inputs, Delta + property name fix",
-  "minLoader": 1,
-  "minLauncher": 1,
-  "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.2.1.0/VscaOverlays.Module-0.2.1.0.dll", "sha256": "8bc4330d4771b227e76044ae8cf26060ee381cdb7c4ba44ce118a76e278d8752", "size": 1378816, "signature": "kUtu/4w7gdlHbvO1R4IM5XpBFazzQKLnUfhT+xWdD+cSXxeIIdWXOa8y5DvCpPpyBmjPYPnK3kcAfYi5hcbRATrWUIXTTS+ppi0sS+q/mvjZvbWDm3nt2lZlpM9lb8jdaTIJNkKZosuWTRfCocizTh8Y2P/iE1VM1JyNRE+iqXI6HN64Tj8TVdhwDH3AjagSeUFqa416fsVldypB53hyn8teAxiYAsH3nICqXhdjCoLvtU5T4bJsbPEriuyAwSFMaKj97OC9DLezECA/y/aTYkXwywSAWukcp98VXoZlwJ+NBW05+ZgTxD2bqQYBH49rRuSMzVLRGjXKP/XipUPIwjsP9VYAJVOsnI6ThtNrDU822pNh95CvaCcTKrT4uDKkSPKH/AyqqHokpIGmywM38kBWGXKf7PkttukensoeRSdGTN/z2EUoA8pBIxKfdKtUP9511qW4fWtsaZL3qyTsfVYl/smMd8tyDDkraSWgmCMFzpt4LlP6TRsQJxo9TKtM" }
+  "version": "0.3.0.0",
+  "notes": "0.3.0.0: Trackside Overlays (renamed), pit window + rejoin",
+  "minLoader": 2,
+  "minLauncher": 2,
+  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.0.0/Trackside.Overlays.Module-0.3.0.0.dll", "sha256": "bdb0ed98bdf99b094480064a05c5517215569d6a227d86d1a343db5f2672c022", "size": 1402368, "signature": "DDSgtaDY0I2QuuQcT2kzFdAx+0aFx5+DVvGuEapZqW7IPN7fTq9Tya3o146v1a6PXcH+aRclq4+8FF60L3Uw3RF6LQHZstRMRobHkqjGEn3C1RIlhD+rCw8RXjUEUaA0aHzTOjlmZwrYoH0M+pVXnoiGnsCGrtL7Yz9Jiix52oYcc5wbJlsqURZ3FY79t25Sd2qxZZhW37MHVoYc9Oo1jjkmZWgq32xu7fd1b84MnvP//H8x9rStl7dQcmaXmL4WzvqIYs8IoTB1Ah7FsmgqRxzzRQr6IymFgHF9WmG48kWPsT+5sAmOiiULwXfaJe84WrR4fWvbYpJXLX0fSAES8IjtcsEVmOx7ZWc/IoUYlppc0JphEEqMqDenW9C5xPv47dVv9tjGevr66QEcMyDKuE8SePYLFJSQRT6GnLr85IQJbRZvuqBkNYQvsdRANtc60WoC6cDyEE4iksL0vYqQE3kzNzDSkYpOXvRG5cKt/f05u4+PY5GAL18IBLbV7tEf" }
 }

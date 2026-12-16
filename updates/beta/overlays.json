@@ -1,0 +1,8 @@
+{
+  "part": "overlays",
+  "version": "0.3.0.0",
+  "notes": "0.3.0.0: Trackside Overlays (renamed), pit window + rejoin",
+  "minLoader": 2,
+  "minLauncher": 2,
+  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.0.0/Trackside.Overlays.Module-0.3.0.0.dll", "sha256": "bdb0ed98bdf99b094480064a05c5517215569d6a227d86d1a343db5f2672c022", "size": 1402368, "signature": "CsWlCWxVIYfhO5JOgN07LS4cWvmEj9i9/YEoenRiirmPicQp8HFLafiA7YYMdWsj6EBKg3lhUS6hVVxNAxY4vIz3nrTxi6rRzXT89XXDgXopMJxpO5EknR2k/qU3bRh47KjyIMiTy5lURYyqzAJ+Y6wSHQMHgIVG22T5uvBBuFNSf3Eruqmhtpe3/nNlKCVQBnDBEPQX7iP9OTWrSCQVj1uJ4kgMjxWCO1zF/SMqH+7yF28IpSmafVumK+C3SgPBCwkiALzuvK+rYSxkx28h+eNQUo6rz6rXi+psCOTEr7wYbLvUKXxNU6bnIUdwBt4XCX4J7ydzGPJda2Mu3seCyQVuoeGlRwxZd9IZAPwzIFP2mxpJxaFWveA9dFjp1RwRXmj+7AGS10rst0UvmoyVpjhq12Ign5cTcxXiaSZheb+0BVePezXviLfG9MAUtx1MbLzkj8gOp17NMZ/zPEQnL1OPoCcF+AJIGHaJiasVWp024xT55bDH8iKy5uX+XCu0" }
+}

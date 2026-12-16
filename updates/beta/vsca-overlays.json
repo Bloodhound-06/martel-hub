@@ -1,8 +1,8 @@
 {
   "part": "vsca-overlays",
-  "version": "0.2.0.0",
-  "notes": "0.2.0.0: new VSCA Fuel overlay (fuel calc) + FUEL tab; includes 0.1.9.0 VSCA Inputs",
+  "version": "0.2.1.0",
+  "notes": "0.2.1.0: pit window + rejoin in VSCA Fuel; also VSCA Fuel, Inputs, Delta + property name fix",
   "minLoader": 1,
   "minLauncher": 1,
-  "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.2.0.0/VscaOverlays.Module-0.2.0.0.dll", "sha256": "94611e6349cfcd9b487dd7e3204dcbbf77c92586b94b817f006ec27f4c24d079", "size": 1318400, "signature": "BWvg4LBsIHSaSMXIKFT2anxvrtETYOUCJBUxQQm1ZrRm5iKz1Yz25rWYY4vKLZNwX4tkdAGkTt2C7m+EV1qi+HJc5cBykVeuiHsmS7oBwgWJJN7kCEyuN6V75G8dXgBZ0tLqiEitBQghkp/gTJacSidCtQALUS5BoRdG0iFTV5nWX/7NIgnAaQZBEkjb54cQzn0fplTB2sXecszSZ9pTYQfOg2r7QUOJWq2k527GXfCmMrLqHYfrs+s6LZ/+6JCZgeOk5xB272cDpG/YhSBffjIs4s+tCzU6cPPTIVyFfM7yQSp3nCS2wsdJR36LWpg/ENyWdAxKX1D41v02PB+ycffgoXylP+bJ9r3fmgONleLtjTFTSaj9BsLEkiOM28Vpe0BJ0xTcBFD7dMyD1lVo5qVQw1OBoHRDnmPqfPdMg3vXkgAujU3RlDD+M1ZBFm7Ev+S4yzC7rxaqVgVMXf6NV7yhjryxhg7kNZpCK1njmhYpUz/aIA58CjC5l3wdnRKl" }
+  "module": { "url": "https://github.com/Bloodhound-06/martel-hub/releases/download/vsca-overlays-v0.2.1.0/VscaOverlays.Module-0.2.1.0.dll", "sha256": "8bc4330d4771b227e76044ae8cf26060ee381cdb7c4ba44ce118a76e278d8752", "size": 1378816, "signature": "kUtu/4w7gdlHbvO1R4IM5XpBFazzQKLnUfhT+xWdD+cSXxeIIdWXOa8y5DvCpPpyBmjPYPnK3kcAfYi5hcbRATrWUIXTTS+ppi0sS+q/mvjZvbWDm3nt2lZlpM9lb8jdaTIJNkKZosuWTRfCocizTh8Y2P/iE1VM1JyNRE+iqXI6HN64Tj8TVdhwDH3AjagSeUFqa416fsVldypB53hyn8teAxiYAsH3nICqXhdjCoLvtU5T4bJsbPEriuyAwSFMaKj97OC9DLezECA/y/aTYkXwywSAWukcp98VXoZlwJ+NBW05+ZgTxD2bqQYBH49rRuSMzVLRGjXKP/XipUPIwjsP9VYAJVOsnI6ThtNrDU822pNh95CvaCcTKrT4uDKkSPKH/AyqqHokpIGmywM38kBWGXKf7PkttukensoeRSdGTN/z2EUoA8pBIxKfdKtUP9511qW4fWtsaZL3qyTsfVYl/smMd8tyDDkraSWgmCMFzpt4LlP6TRsQJxo9TKtM" }
 }
